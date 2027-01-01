@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festivos de Colombia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>Festivos de Colombia</h1>
+        <p>Consulta los días festivos de cualquier año, calculados con la Ley Emiliani.</p>
+    </header>
+
+    <main class="contenedor">
+        <section class="tarjeta destacada">
+            <h2>Próximo festivo</h2>
+            <p id="proximo-nombre" class="proximo-nombre">Cargando...</p>
+            <p id="proximo-fecha"></p>
+            <p id="proximo-faltan" class="faltan"></p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>¿Es festivo?</h2>
+            <form id="form-consulta" class="formulario">
+                <input type="date" id="fecha" required>
+                <button type="submit">Consultar</button>
+            </form>
+            <p id="resultado-consulta" class="resultado"></p>
+        </section>
+
+        <section class="tarjeta">
+            <div class="fila-titulo">
+                <h2>Festivos del año</h2>
+                <form id="form-anio" class="formulario">
+                    <input type="number" id="anio" min="1984" max="2100" value="2027" required>
+                    <button type="submit">Ver</button>
+                </form>
+            </div>
+            <p id="total" class="total"></p>
+            <ul id="lista-festivos" class="lista"></ul>
+        </section>
+    </main>
+
+    <footer class="pie">Hecho por Kevin Royo con Spring Boot y JavaScript.</footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
